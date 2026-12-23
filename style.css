@@ -1,0 +1,34 @@
+@font-face { font-family: "Lilita One"; src: url("lilita-one.ttf") format("truetype"); font-display: swap; }
+@font-face { font-family: Fredoka; src: url("fredoka.ttf") format("truetype"); font-weight: 300 700; font-display: swap; }
+:root { color-scheme: light; --encre: #2B1D3A; --rose: #D11F63; --creme: #FFFDF7; }
+* { box-sizing: border-box; }
+html { background: #E85E9E; }
+body {
+  margin: 0; min-height: 100vh; color: var(--encre); font: 500 1.0625rem/1.6 Fredoka, "Trebuchet MS", system-ui, sans-serif;
+  background: repeating-conic-gradient(from 0deg at 50% 220px, rgba(255, 255, 255, .09) 0 9deg, transparent 9deg 18deg), linear-gradient(#FFB85C, #FF8A6B 460px, #E85E9E);
+}
+a { color: var(--rose); font-weight: 600; text-underline-offset: 3px; }
+a:focus-visible { outline: 3px solid var(--encre); outline-offset: 3px; border-radius: 6px; }
+.haut { display: flex; align-items: center; justify-content: space-between; gap: 16px; max-width: 760px; margin: 0 auto; padding: 18px 20px 0; }
+.haut img { width: 168px; height: auto; display: block; }
+.langue { color: var(--encre); background: var(--creme); border: 3px solid var(--encre); border-radius: 14px; padding: 5px 14px; text-decoration: none; box-shadow: 0 4px 0 rgba(60, 20, 60, .4); }
+main { max-width: 760px; margin: 0 auto; padding: 12px 20px 48px; }
+.titre { display: grid; grid-template-columns: 1fr 150px; align-items: end; gap: 12px; }
+.titre img { width: 150px; height: auto; display: block; margin-bottom: -7px; }
+h1, h2 { font-family: "Lilita One", "Arial Black", sans-serif; font-weight: 400; line-height: 1.12; text-wrap: balance; }
+h1 { font-size: clamp(2.1rem, 8vw, 3.2rem); margin: 22px 0 20px; color: #FFFFFF; -webkit-text-stroke: 9px var(--encre); paint-order: stroke fill; }
+h2 { font-size: 1.45rem; margin: 0 0 8px; color: var(--rose); }
+.carte { background: var(--creme); border: 4px solid var(--encre); border-radius: 26px; box-shadow: 0 7px 0 rgba(60, 20, 60, .35); padding: 26px 28px; margin: 0 0 20px; }
+.carte > :last-child { margin-bottom: 0; }
+.carte p { margin: 0 0 12px; max-width: 66ch; }
+.carte ul { margin: 0 0 12px; padding-left: 1.2em; }
+.carte li { margin-bottom: 6px; }
+.fort { font-size: 1.2rem; line-height: 1.5; }
+.bas { text-align: center; color: #FFFFFF; font-weight: 600; padding: 0 20px 40px; }
+.bas a { color: #FFFFFF; }
+.accueil { text-align: center; }
+.accueil .logo { width: min(520px, 92%); height: auto; margin: 26px auto 10px; display: block; }
+.accueil .troupe { width: min(620px, 100%); height: auto; display: block; margin: 0 auto -8px; }
+.accueil .carte { padding: 24px; }
+.manque { background: #FFE27A; border: 2px dashed var(--encre); border-radius: 6px; padding: 0 6px; }
+@media (max-width: 520px) { .carte { padding: 20px; border-radius: 22px; } .titre { grid-template-columns: 1fr 104px; } .titre img { width: 104px; } .haut img { width: 132px; } }
